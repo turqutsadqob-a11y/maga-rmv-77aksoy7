@@ -3,86 +3,125 @@
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MAGA | Unknown Legend</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MAGA | Dark Legend</title>
 <style>
 *{box-sizing:border-box}
 body{
- margin:0;
- background:#080808;
- color:#eee;
+ margin:0;background:#050505;color:white;
  font-family:Arial,sans-serif;
- text-align:center;
+ overflow-x:hidden;
 }
-main{max-width:750px;margin:auto;padding:55px 22px}
+body:before{
+ content:"";position:fixed;inset:0;z-index:-2;
+ background:
+ radial-gradient(ellipse at 15% 20%,#a000003d,transparent 40%),
+ radial-gradient(ellipse at 85% 65%,#ff001b30,transparent 42%),
+ radial-gradient(ellipse at 50% 100%,#65000040,transparent 45%);
+ animation:glow 5s ease-in-out infinite alternate;
+}
+@keyframes glow{
+ from{filter:brightness(.7)}
+ to{filter:brightness(1.7)}
+}
+header{
+ padding:25px 15px;text-align:center;
+ border-bottom:1px solid #ff202055;
+ box-shadow:0 0 25px #ff001b22;
+}
+.logo{
+ font-size:42px;font-weight:900;
+ letter-spacing:8px;color:#ff2525;
+ text-shadow:0 0 10px red,0 0 35px #ff0000;
+}
+main{max-width:760px;margin:auto;padding:35px 20px}
+.hero{
+ text-align:center;padding:65px 10px;
+ border:1px solid #ff303044;
+ border-radius:20px;
+ background:linear-gradient(145deg,#190505aa,#080808dd);
+ box-shadow:0 0 35px #ff000022,inset 0 0 30px #ff000015;
+}
 h1{
- color:#fff;
- font-size:55px;
- letter-spacing:8px;
- text-shadow:0 0 18px #777;
+ font-size:48px;letter-spacing:5px;
+ text-shadow:0 0 15px red,0 0 35px #ff0000;
 }
-h2{color:#aaa;letter-spacing:3px}
-.line{height:1px;background:#444;margin:35px 0}
-p{font-size:18px;line-height:1.9;color:#bbb}
-.tag{color:#888;letter-spacing:4px;font-size:12px}
-a{
- display:inline-block;
- color:white;
- border:1px solid #777;
- padding:15px 25px;
- text-decoration:none;
- border-radius:5px;
- margin-top:15px;
+h2{color:#ff3838;text-shadow:0 0 12px #ff000077}
+p{color:#ccc;line-height:2;font-size:17px}
+section{
+ margin-top:35px;padding:25px;
+ border:1px solid #ff303044;
+ border-radius:15px;background:#100909cc;
+ box-shadow:0 0 22px #ff00001c;
 }
-a:hover{background:#fff;color:#000}
-footer{color:#666;margin-top:55px;font-size:13px}
+section:hover{box-shadow:0 0 30px #ff000055}
+.tag{color:#ff5555;letter-spacing:4px;font-size:12px}
+.button{
+ display:inline-block;margin-top:15px;padding:16px 25px;
+ color:white;text-decoration:none;
+ border:1px solid #ff2929;border-radius:9px;
+ box-shadow:0 0 18px #ff000055;
+}
+.button:hover{background:#e00020;box-shadow:0 0 30px red}
+footer{text-align:center;padding:40px;color:#777}
 </style>
 </head>
 <body>
+
+<header>
+<div class="logo">☠ MAGA ☠</div>
+<div class="tag">UNKNOWN DIGITAL LEGEND</div>
+</header>
+
 <main>
-<div class="tag">UNKNOWN DIGITAL IDENTITY</div>
-<h1>☠ MAGA</h1>
+<div class="hero">
+<div class="tag">2000 — ∞</div>
+<h1>MAGA</h1>
 <h2>SANAL DÜNYANIN GİZEMİ</h2>
-<div class="line"></div>
+<p>Bir isim. Bir geçmiş. Cevapsız binlerce soru.</p>
+<p><i>İnternet her şeyi unutur sanıyorsan,
+MAGA'yı hiç duymamışsın demektir.</i></p>
+</div>
 
-<p>2000 — ∞</p>
-<h2>BİR İSİM. BİR GEÇMİŞ.</h2>
-<p>İnternet her şeyi unutur sanıyorsan,
-MAGA'yı hiç duymamışsın demektir.</p>
-
-<div class="line"></div>
+<section>
 <h2>👁 MAGA KİMDİR?</h2>
-<p>MAGA, sanal dünyanın karanlık ve
-gizemli hikâyeleriyle anılan bir isimdir.</p>
+<p>MAGA, sanal dünyanın karanlık ve gizemli hikâyeleriyle anılan isimlerinden biridir. Dijital dünyada bıraktığı izler, geçmişi ve hakkında anlatılan hikâyeler onu merak edilen bir isim hâline getirmiştir.</p>
+</section>
 
+<section>
 <h2>☠ HESAP KAPATMA EFSANESİ</h2>
-<p>MAGA hakkında yıllardır farklı
-hesap kapatma söylentileri anlatılır.
-Gerçekler ve söylentiler birbirine karışmıştır.</p>
+<p>MAGA adı, geçmişte hesap kapatmalarıyla ilgili söylentilerle anılmıştır. Gerçekler ve söylentiler birbirine karışmış, geride birçok cevapsız soru kalmıştır.</p>
+</section>
 
-<div class="line"></div>
-<h2>2022 — SON İZ</h2>
-<p>2022 yılında MAGA ismi yeniden gündeme geldi.
-Ardından uzun bir sessizlik başladı.</p>
-<p>Yeni açıklama yok.<br>
-Yeni paylaşım yok.<br>
-Cevapsız sorular...</p>
+<section>
+<h2>🕰 2022 — SON İZ</h2>
+<p>2022 yılında MAGA adı yeniden gündeme geldi. Ardından uzun bir sessizlik başladı. Yeni açıklamalar ve haberler gelmedi. Hikâyenin devamı ise gizemini korudu.</p>
+</section>
 
-<div class="line"></div>
+<section>
+<h2>🌐 SANAL DÜNYA</h2>
+<p>Sanal dünya milyonlarca kimliğin, binlerce hikâyenin ve sayısız dijital izin bulunduğu sonsuz bir evrendir. Bazı isimler unutulur, bazıları ise yıllar geçse bile hatırlanmaya devam eder.</p>
+</section>
+
+<section style="text-align:center">
 <h2>📱 YENİ DİJİTAL ADRES</h2>
-<p>MAGA'nın yeni sosyal medya hesabı:</p>
-<a href="https://www.tiktok.com/@userwsws7">
-TIKTOK — @userwsws7
+<p>MAGA'nın yeni TikTok hesabı:</p>
+<a class="button" href="https://www.tiktok.com/@userwsws7">
+TIKTOK — @userwsws7 ↗
 </a>
+</section>
 
-<div class="line"></div>
+<section style="text-align:center">
 <h2>亗 MAGA 亗</h2>
-<p>Bazı hikâyeler bitmez.<br>
-Sadece yeni bir sayfa açılır.</p>
-
+<p>Geçmiş karanlık olabilir.<br>
+Ama hikâye henüz bitmedi.</p>
 <div class="tag">IDENTITY: UNKNOWN</div>
-<div class="tag">NEW ACCOUNT: @userwsws7</div>
-<footer>© MAGA DIGITAL WORLD</footer>
+<div class="tag">STATUS: ACTIVE</div>
+</section>
 </main>
+
+<footer>
+☠ MAGA DIGITAL WORLD ☠
+</footer>
 </body>
 </html>
