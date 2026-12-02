@@ -1,94 +1,88 @@
 
-<div align="center">
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAGA | Unknown Legend</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#080808;
+ color:#eee;
+ font-family:Arial,sans-serif;
+ text-align:center;
+}
+main{max-width:750px;margin:auto;padding:55px 22px}
+h1{
+ color:#fff;
+ font-size:55px;
+ letter-spacing:8px;
+ text-shadow:0 0 18px #777;
+}
+h2{color:#aaa;letter-spacing:3px}
+.line{height:1px;background:#444;margin:35px 0}
+p{font-size:18px;line-height:1.9;color:#bbb}
+.tag{color:#888;letter-spacing:4px;font-size:12px}
+a{
+ display:inline-block;
+ color:white;
+ border:1px solid #777;
+ padding:15px 25px;
+ text-decoration:none;
+ border-radius:5px;
+ margin-top:15px;
+}
+a:hover{background:#fff;color:#000}
+footer{color:#666;margin-top:55px;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<div class="tag">UNKNOWN DIGITAL IDENTITY</div>
+<h1>☠ MAGA</h1>
+<h2>SANAL DÜNYANIN GİZEMİ</h2>
+<div class="line"></div>
 
-# ☠️ 亗 MAGA 亗
-## SANAL DÜNYANIN EN GİZEMLİ İSİMLERİNDEN
+<p>2000 — ∞</p>
+<h2>BİR İSİM. BİR GEÇMİŞ.</h2>
+<p>İnternet her şeyi unutur sanıyorsan,
+MAGA'yı hiç duymamışsın demektir.</p>
 
-`2000 — ∞`
+<div class="line"></div>
+<h2>👁 MAGA KİMDİR?</h2>
+<p>MAGA, sanal dünyanın karanlık ve
+gizemli hikâyeleriyle anılan bir isimdir.</p>
 
-**BİR İSİM. BİR GEÇMİŞ. CEVAPSIZ BİNLERCE SORU.**
+<h2>☠ HESAP KAPATMA EFSANESİ</h2>
+<p>MAGA hakkında yıllardır farklı
+hesap kapatma söylentileri anlatılır.
+Gerçekler ve söylentiler birbirine karışmıştır.</p>
 
-*"İnternet her şeyi unutur sanıyorsan, MAGA'yı hiç duymamışsın demektir."*
+<div class="line"></div>
+<h2>2022 — SON İZ</h2>
+<p>2022 yılında MAGA ismi yeniden gündeme geldi.
+Ardından uzun bir sessizlik başladı.</p>
+<p>Yeni açıklama yok.<br>
+Yeni paylaşım yok.<br>
+Cevapsız sorular...</p>
 
-</div>
+<div class="line"></div>
+<h2>📱 YENİ DİJİTAL ADRES</h2>
+<p>MAGA'nın yeni sosyal medya hesabı:</p>
+<a href="https://www.tiktok.com/@userwsws7">
+TIKTOK — @userwsws7
+</a>
 
----
+<div class="line"></div>
+<h2>亗 MAGA 亗</h2>
+<p>Bazı hikâyeler bitmez.<br>
+Sadece yeni bir sayfa açılır.</p>
 
-# 👁️ MAGA KİMDİR?
-
-MAGA, sanal dünyanın karanlık ve gizemli hikâyeleriyle anılan isimlerinden biridir.
-
-2000'li yıllardan başlayan dijital dünya hikâyesi, zaman içerisinde farklı platformlar ve internet topluluklarıyla anılmıştır.
-
-MAGA ismi, hesap kapatmalarıyla ilgili söylentiler ve gizemli olaylarla özdeşleşmiştir.
-
-Onun hakkında çok şey konuşuldu. Ancak gerçek kimliği ve geçmişi hakkında kesin bilgiler hiçbir zaman ortaya konulmadı.
-
-# ☠️ HESAP KAPATMA EFSANESİ
-
-MAGA ismiyle ilgili en çok konuşulan konulardan biri hesap kapatma hikâyeleridir.
-
-Bazı internet kullanıcıları onun adını duyduklarında eski olayları hatırladıklarını anlatır.
-
-Gerçek neydi?
-Söylenti neydi?
-Kimse kesin olarak bilmiyor.
-
-# 🕰️ 2022 — SON İZ
-
-2022 yılında MAGA adı yeniden gündeme geldi.
-
-Ardından uzun bir sessizlik başladı.
-
-Yeni açıklama yok.
-Yeni haber yok.
-Yeni bir iz yok.
-
-Sanki sanal dünyadan kaybolmuştu.
-
-# 🕷️ CEVAPSIZ SORULAR
-
-- MAGA gerçekte kimdi?
-- Neden 2022'den sonra sessiz kaldı?
-- Eski hesaplara ne oldu?
-- Hakkındaki hikâyelerin ne kadarı gerçekti?
-- Neden bu isim hâlâ merak ediliyor?
-
-# 📱 YENİDEN DÖNÜŞ — TIKTOK
-
-Uzun süren sessizliğin ardından MAGA'nın yeni sosyal medya hesabı:
-
-## 🔥 [@userwsws7](https://www.tiktok.com/@userwsws7)
-
-**PLATFORM:** TIKTOK
-
-**USERNAME:** @userwsws7
-
-**STATUS:** YENİ HESAP
-
-MAGA'nın yeni dijital adresi artık burada.
-
-[ TIKTOK PROFİLİNİ ZİYARET ET ](https://www.tiktok.com/@userwsws7)
-
-# 🔒 SON KAYIT
-
-Bazı isimler unutulur.
-Bazı hikâyeler yarım kalır.
-Bazı soruların cevabı hiçbir zaman bulunamaz.
-
-MAGA'nın hikâyesi ise hâlâ anlatılmaya devam ediyor.
-
-<div align="center">
-
-# 亗 MAGA 亗
-
-**THE UNKNOWN DIGITAL LEGEND**
-
-`IDENTITY: UNKNOWN`
-`LAST KNOWN ERA: 2022`
-`NEW ACCOUNT: @userwsws7`
-`STATUS: RETURNED`
-
-*"Geçmiş karanlık olabilir. Ama hikâye henüz bitmedi..."*
-
-</div>
+<div class="tag">IDENTITY: UNKNOWN</div>
+<div class="tag">NEW ACCOUNT: @userwsws7</div>
+<footer>© MAGA DIGITAL WORLD</footer>
+</main>
+</body>
+</html>
